@@ -1,0 +1,17 @@
+**/.git
+**/.gitignore
+**/.editorconfig
+**/README.md
+**/Dockerfile
+**/.dockerignore
+**/.github
+
+# Build artefacts
+**/bin
+**/obj
+**/TestResults
+
+# IDE
+**/.vs
+**/.vscode
+**/*.user

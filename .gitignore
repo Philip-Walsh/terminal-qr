@@ -52,3 +52,20 @@ CodeCoverage/
 *.VisualState.xml
 TestResult.xml
 nunit-*.xml
+
+# Secrets and environment — never commit these
+.env
+.env.*
+*.env
+secrets/
+appsettings.Production.json
+
+# Test results
+TestResults/
+coverage/
+
+# IDE
+.vs/
+.vscode/
+*.user
+launchSettings.json
