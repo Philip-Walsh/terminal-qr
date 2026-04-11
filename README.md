@@ -55,8 +55,6 @@ A fast, dependency-free CLI tool that renders QR codes directly in your terminal
 docker pull ghcr.io/philip-walsh/terminal-qr:main
 
 docker run --rm ghcr.io/philip-walsh/terminal-qr:main "https://github.com"
-
-
 ```
 
 ### Option B — Build from source
