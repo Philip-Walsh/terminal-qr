@@ -1,4 +1,4 @@
-# [Terminal QR Code Generator](https://philipwalsh.github.io/terminal-qr/)
+# Terminal QR Code Generator
 
 [![CI](https://github.com/Philip-Walsh/terminal-qr/actions/workflows/ci.yml/badge.svg)](https://github.com/Philip-Walsh/terminal-qr/actions/workflows/ci.yml)
 [![Docker](https://github.com/Philip-Walsh/terminal-qr/actions/workflows/docker.yml/badge.svg)](https://github.com/Philip-Walsh/terminal-qr/actions/workflows/docker.yml)
